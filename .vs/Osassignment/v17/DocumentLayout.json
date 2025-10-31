@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{965160A8-603E-4602-8B25-39BE883A1696}|Osassignment.vcxproj|C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\task2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{965160A8-603E-4602-8B25-39BE883A1696}|Osassignment.vcxproj|solutionrelative:task2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965160A8-603E-4602-8B25-39BE883A1696}|Osassignment.vcxproj|C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\MLFQ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{965160A8-603E-4602-8B25-39BE883A1696}|Osassignment.vcxproj|solutionrelative:MLFQ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{965160A8-603E-4602-8B25-39BE883A1696}|Osassignment.vcxproj|C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\MLQ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{965160A8-603E-4602-8B25-39BE883A1696}|Osassignment.vcxproj|solutionrelative:MLQ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "task2.cpp",
+              "DocumentMoniker": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\task2.cpp",
+              "RelativeDocumentMoniker": "task2.cpp",
+              "ToolTip": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\task2.cpp",
+              "RelativeToolTip": "task2.cpp",
+              "ViewState": "AQIAAI4BAAAAAAAAAAAmwA4CAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-29T19:28:10.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MLFQ.cpp",
+              "DocumentMoniker": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\MLFQ.cpp",
+              "RelativeDocumentMoniker": "MLFQ.cpp",
+              "ToolTip": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\MLFQ.cpp",
+              "RelativeToolTip": "MLFQ.cpp",
+              "ViewState": "AQIAAAMBAAAAAAAAAADwvxcBAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-29T17:25:03.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MLQ.cpp",
+              "DocumentMoniker": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\MLQ.cpp",
+              "RelativeDocumentMoniker": "MLQ.cpp",
+              "ToolTip": "C:\\Users\\zainu\\OneDrive\\Desktop\\Osassignment\\MLQ.cpp",
+              "RelativeToolTip": "MLQ.cpp",
+              "ViewState": "AQIAADYBAAAAAAAAAADwv0EBAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-29T16:34:06.217Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
